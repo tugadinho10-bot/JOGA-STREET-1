@@ -1,0 +1,9 @@
+﻿{
+  "name": "joga-street-league-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "10.0.11"
+  }
+}
